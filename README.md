@@ -26,4 +26,4 @@ Task 1 – Sales Performance Dashboard
 
 
 ## Author
-### Rahul Sonawane - Sales Performance Dashboard Project
+### Pratik Pawar - Sales Performance Dashboard Project
