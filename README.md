@@ -1,29 +1,45 @@
-# FUTURE_DS_1
-Task 1 – Sales Performance Dashboard 
-- This project presents an interactive Sales Performance Dashboard designed to track, analyze, and visualize key sales metrics. The dashboard helps stakeholders monitor revenue trends, product performance, regional sales, and team efficiency.
+# FUTURE_DS_01
 
-## Tools Used
--Power BI – Dashboard creation and data visualization
+## Task 1 – Sales Performance Dashboard
 
--Excel – Initial data exploration and quick transformations
+This project focuses on building an interactive **Sales Performance Dashboard** to analyze business sales data and generate meaningful insights. The dashboard provides a clear view of revenue patterns, product performance, and regional sales trends to support data-driven decision-making.
 
--Python – Advanced data cleaning and preprocessing
+---
 
-## Key Features
--Total sales, profit, and order volume KPIs
+## 🔧 Tools Used
 
--Monthly and quarterly sales trends
+* **Power BI** – For creating interactive dashboards and visualizations
+* **Excel** – For initial data exploration and preprocessing
+* **Python** – For data cleaning and transformation
 
--Top-performing products and regions
+---
 
--Sales target vs actual analysis
+## 📊 Key Features
 
--Interactive filters (time period, region, product category)
+* Overview of total sales, profit, and order volume (KPIs)
+* Analysis of monthly and quarterly sales trends
+* Identification of top-performing products and regions
+* Comparison of sales targets vs actual performance
+* Interactive filters for dynamic data exploration
 
-## Output Preview
-<img width="1436" height="805" alt="Screenshot_Dashboard" src="https://github.com/user-attachments/assets/ada27456-4d7b-44c4-993f-a22165e6e0d3" />
+---
 
+## 📈 Key Insights
 
+* Sales performance varies across different time periods
+* A few products contribute significantly to overall revenue
+* Certain regions show stronger sales performance
+* Data visualization helps in identifying business opportunities
 
-## Author
-### Pratik Pawar - Sales Performance Dashboard Project
+---
+
+## 🖼️ Dashboard Preview
+
+<img width="1436" height="805" alt="Sales Dashboard" src="https://github.com/user-attachments/assets/ada27456-4d7b-44c4-993f-a22165e6e0d3" />
+
+---
+
+## 👨‍💻 Author
+
+**Pratik Pawar**
+Sales Performance Dashboard Project
